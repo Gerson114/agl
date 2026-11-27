@@ -41,7 +41,7 @@ const diferenciais: Diferencial[] = [
     {
         icone: FaShieldHalved,
         titulo: "Transparência e propriedade",
-        descricao: "Código, conteúdo e domínio são seus desde a entrega. Condições claras, sem letra miúda.",
+        descricao: "As condições de compra ou aluguel, propriedade e suporte são apresentadas com clareza na proposta.",
     },
     {
         icone: FaScrewdriverWrench,
@@ -79,7 +79,7 @@ const etapas: Etapa[] = [
         icone: FaTruck,
         numero: "03",
         titulo: "Entrega",
-        descricao: "Você recebe o projeto no ar, testado, com o código e os dados 100% seus desde o primeiro dia.",
+        descricao: "Você recebe o projeto testado, com as condições de uso e propriedade definidas conforme a modalidade contratada.",
     },
     {
         icone: FaComments,

@@ -32,6 +32,14 @@ export const metadata: Metadata = {
   ...homeMetadata,
   metadataBase: new URL(baseUrl),
   keywords: [
+    "sistema de agendamentos",
+    "sistema de pedidos",
+    "gestão de projetos e equipes",
+    "criação de sistemas",
+    "gestão de tráfego pago",
+    "gestão de Meta Ads",
+    "criação de landing pages",
+    "anúncios online para empresas",
     "sistema interno para empresas",
     "desenvolvimento de sistemas personalizados",
     "automação de processos empresariais",
@@ -100,7 +108,7 @@ export default function RootLayout({
               url: baseUrl,
               image: `${baseUrl}/logo.png`,
               description:
-                "Desenvolvimento de sistemas internos e automação de processos para empresas, com gestão de tarefas, dashboards e integrações sob medida.",
+                "Criação de sistemas sob medida e gestão de tráfego pago para empresas.",
               address: {
                 "@type": "PostalAddress",
                 addressCountry: "BR",
@@ -123,9 +131,10 @@ export default function RootLayout({
               },
               hasOfferCatalog: {
                 "@type": "OfferCatalog",
-                name: "Sistemas internos e automação de processos",
+                name: "Sistemas sob medida e tráfego pago",
                 itemListElement: [
                   { "@type": "Service", name: "Sistema interno sob medida", description: "Sistemas internos personalizados para organizar as rotinas e informações da empresa." },
+                  { "@type": "Service", name: "Tráfego pago", description: "Planejamento e gestão de campanhas de anúncios online." },
                   { "@type": "Service", name: "Automação de processos", description: "Mapeamento e automação de processos empresariais e integração entre ferramentas." },
                   { "@type": "Service", name: "Gestão de tarefas e equipes", description: "Sistemas de tarefas, projetos, prazos e equipes feitos sob medida." },
                   { "@type": "Service", name: "Dashboards e indicadores", description: "Painéis de gestão com indicadores da operação e do negócio." },

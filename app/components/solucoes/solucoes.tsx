@@ -24,14 +24,14 @@ export default function Solucoes({ headingLevel = "h2" }: { headingLevel?: "h1" 
                         className="text-3xl sm:text-4xl md:text-5xl font-bold text-black tracking-tight leading-tight"
                         style={{ fontFamily: FONT_DISPLAY }}
                     >
-                        Sistemas internos e automações para a sua empresa
+                        Sistemas e tráfego pago para a sua empresa
                     </Heading>
                     <div className="mt-5 mx-auto w-16 h-1.5 bg-[#1D4FE0]" />
                     <p
                         className="mt-6 text-slate-600 text-lg leading-relaxed"
                         style={{ fontFamily: FONT_BODY }}
                     >
-                        Conheça as soluções para organizar a operação e automatizar processos.
+                        Conheça as soluções para organizar sua operação e alcançar novos clientes.
                         Cada projeto tem escopo e investimento definidos conforme a sua necessidade.
                     </p>
                 </Reveal>

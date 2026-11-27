@@ -30,8 +30,8 @@ const pilares: Pilar[] = [
     },
     {
         icone: FaChartLine,
-        titulo: "Processos conectados",
-        descricao: "Conecte equipes, informações e ferramentas nos fluxos de trabalho da empresa.",
+        titulo: "Mais oportunidades",
+        descricao: "Alcance novos públicos com campanhas de anúncios alinhadas aos objetivos do seu negócio.",
     },
 ];
 
@@ -45,25 +45,14 @@ export default function Sobre({ headingLevel = "h2" }: { headingLevel?: "h1" | "
                     className="text-3xl sm:text-4xl md:text-5xl font-bold text-black tracking-tight leading-tight"
                     style={{ fontFamily: FONT_DISPLAY }}
                 >
-                    Menos tarefa manual. Mais clareza.
+                    Mais organização para crescer. Mais pessoas para alcançar.
                 </Heading>
                 <div className="mt-5 mx-auto w-16 h-1.5 bg-[#1D4FE0]" />
                 <p
                     className="mt-6 text-slate-600 text-lg leading-relaxed max-w-3xl mx-auto"
                     style={{ fontFamily: FONT_BODY }}
                 >
-                    A Chonnostech desenvolve para empresas:{" "}
-                    <strong className="text-black font-semibold">
-                        soluções em sistemas e automações
-                    </strong>{" "}
-                    que otimizam a gestão do seu negócio, conectando{" "}
-                    <strong className="text-black font-semibold">
-                        tarefas, equipes e processos
-                    </strong>{" "}
-                    em um só lugar.{" "}
-                    <strong className="text-black font-semibold">
-                        Sistemas internos e automação para a sua empresa.
-                    </strong>
+                    A Chonnostech une <strong className="text-black font-semibold">criação de sistemas sob medida</strong> e <strong className="text-black font-semibold">tráfego pago</strong> para ajudar empresas a organizar sua rotina e alcançar novos clientes. Cada projeto começa com os objetivos e as necessidades do seu negócio.
                 </p>
             </Reveal>
 

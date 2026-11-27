@@ -31,6 +31,8 @@ export default function Contato({ headingLevel = "h2" }: { headingLevel?: "h1" |
     const [telefone, setTelefone] = useState("");
     const [servico, setServico] = useState(servicos[0]);
     const [mensagem, setMensagem] = useState("");
+    const [contratacao, setContratacao] = useState("");
+    const [pagamento, setPagamento] = useState("");
     const [erro, setErro] = useState("");
 
     function handleSubmit(e: FormEvent) {
@@ -45,6 +47,8 @@ export default function Contato({ headingLevel = "h2" }: { headingLevel?: "h1" |
         const texto =
             `Olá! Meu nome é ${nome}.\n` +
             `Tenho interesse em: ${servico}.\n` +
+            (servico === "Sistema interno sob medida" && contratacao ? `Forma de contratação: ${contratacao}\n` : "") +
+            (servico === "Sistema interno sob medida" && contratacao === "Aluguel mensal" && pagamento ? `Pagamento de preferência: ${pagamento}\n` : "") +
             (mensagem.trim() ? `Mensagem: ${mensagem}\n` : "") +
             `Telefone para contato: ${telefone}`;
 
@@ -61,7 +65,7 @@ export default function Contato({ headingLevel = "h2" }: { headingLevel?: "h1" |
                         className="text-3xl sm:text-4xl md:text-5xl font-bold text-black tracking-tight leading-tight"
                         style={{ fontFamily: FONT_DISPLAY }}
                     >
-                        Vamos tirar sua empresa da planilha?
+                        Vamos conversar sobre seus objetivos?
                     </Heading>
                     <div className="mt-5 mx-auto w-16 h-1.5 bg-[#1D4FE0]" />
                     <p
@@ -196,6 +200,27 @@ export default function Contato({ headingLevel = "h2" }: { headingLevel?: "h1" |
                             <FaChevronDown className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 text-sm" />
                         </div>
                     </div>
+
+                    {servico === "Sistema interno sob medida" && (
+                        <div className="flex flex-col gap-2">
+                            <label htmlFor="contratacao" className="text-sm font-semibold text-black">Forma de contratação</label>
+                            <select id="contratacao" value={contratacao} onChange={(e) => setContratacao(e.target.value)} className="w-full border border-slate-200 bg-white px-4 py-3 text-slate-800 focus:border-[#1D4FE0]">
+                                <option value="">Quero conversar sobre as opções</option>
+                                <option value="Compra">Compra</option>
+                                <option value="Aluguel mensal">Aluguel mensal</option>
+                            </select>
+                            {contratacao === "Aluguel mensal" && (
+                                <>
+                                    <label htmlFor="pagamento" className="mt-3 text-sm font-semibold text-black">Preferência de pagamento</label>
+                                    <select id="pagamento" value={pagamento} onChange={(e) => setPagamento(e.target.value)} className="w-full border border-slate-200 bg-white px-4 py-3 text-slate-800 focus:border-[#1D4FE0]">
+                                        <option value="">Selecione uma opção</option>
+                                        <option value="Pix">Pix</option>
+                                        <option value="Boleto">Boleto</option>
+                                    </select>
+                                </>
+                            )}
+                        </div>
+                    )}
 
                     {/* Mensagem */}
                     <div className="flex flex-col gap-2">

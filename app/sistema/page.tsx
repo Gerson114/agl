@@ -1,9 +1,9 @@
 import { createPageMetadata } from "../lib/metadata";
 import Link from "next/link";
 import {
-    FaArrowTrendUp,
-    FaGears,
-    FaFileInvoice,
+    FaCalendarCheck,
+    FaClipboardList,
+    FaFolderOpen,
     FaUsers,
     FaChartLine,
     FaListCheck,
@@ -19,7 +19,7 @@ const FONT_BODY = "'Inter', sans-serif";
 export const metadata = createPageMetadata({
     title: "Sistemas Internos sob Medida | Chonnostech",
     description:
-        "Centralize vendas, financeiro, tarefas e indicadores em um sistema interno sob medida. A Chonnostech desenvolve os módulos conforme os processos da sua empresa.",
+        "Sistemas sob medida para agendamentos, pedidos, tarefas, projetos, equipes e dashboards, de acordo com a rotina da sua empresa.",
     path: "/sistema",
 });
 
@@ -31,24 +31,24 @@ interface Modulo {
 
 const modulos: Modulo[] = [
     {
-        icone: FaArrowTrendUp,
-        titulo: "Vendas",
-        descricao: "Pedidos, faturamento e comissões acompanhados em tempo real, sem depender de planilha paralela.",
+        icone: FaCalendarCheck,
+        titulo: "Agendamentos",
+        descricao: "Organize horários, atendimentos e compromissos conforme a rotina do seu negócio.",
     },
     {
-        icone: FaFileInvoice,
-        titulo: "Financeiro",
-        descricao: "Contas a pagar e a receber, fluxo de caixa e fechamento do mês num só lugar, sempre atualizado.",
-    },
-    {
-        icone: FaGears,
-        titulo: "Automação de rotinas",
-        descricao: "Reduza tarefas manuais com fluxos e notificações definidos para o processo da sua empresa.",
+        icone: FaClipboardList,
+        titulo: "Pedidos",
+        descricao: "Registre e acompanhe pedidos e suas etapas em um só lugar.",
     },
     {
         icone: FaListCheck,
-        titulo: "Tarefas e projetos",
-        descricao: "Demandas, responsáveis, prioridades e prazos organizados por etapa do processo.",
+        titulo: "Tarefas",
+        descricao: "Organize demandas, responsáveis, prioridades e prazos para acompanhar o trabalho.",
+    },
+    {
+        icone: FaFolderOpen,
+        titulo: "Projetos",
+        descricao: "Acompanhe etapas, entregas e prazos dos projetos da sua empresa.",
     },
     {
         icone: FaUsers,
@@ -72,15 +72,14 @@ export default function SistemaPage() {
                         className="text-3xl sm:text-4xl md:text-5xl font-bold text-black tracking-tight leading-tight"
                         style={{ fontFamily: FONT_DISPLAY }}
                     >
-                        Um sistema interno montado de acordo com os processos da sua empresa
+                        Um sistema para sua empresa, do jeito que você precisa
                     </h1>
                     <div className="mt-5 mx-auto w-16 h-1.5 bg-[#1D4FE0]" />
                     <p
                         className="mt-6 text-slate-600 text-lg leading-relaxed"
                         style={{ fontFamily: FONT_BODY }}
                     >
-                        Desenvolvemos sistemas internos conforme a rotina da sua equipe: gestão de tarefas,
-                        dashboards, vendas, financeiro, estoque e automações, no mesmo ambiente.
+                        Desenvolvemos sistemas internos conforme a rotina da sua equipe: agendamentos, pedidos, tarefas, projetos, equipes e dashboards, conforme as necessidades do seu negócio.
                     </p>
                 </Reveal>
 
@@ -109,6 +108,48 @@ export default function SistemaPage() {
                             </Reveal>
                         );
                     })}
+                </div>
+            </section>
+
+            <section className="w-full bg-[#F5F6FA] px-4 py-20">
+                <Reveal className="mx-auto mb-10 max-w-3xl text-center">
+                    <Eyebrow>Compra ou aluguel</Eyebrow>
+                    <h2 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Escolha como ter seu sistema</h2>
+                    <p className="mt-5 text-lg leading-relaxed text-slate-600">Você pode comprar seu sistema ou alugar uma solução desenvolvida para sua empresa. Veja como funciona cada opção.</p>
+                </Reveal>
+                <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-2">
+                    <Reveal className="h-full">
+                        <div className="flex h-full flex-col rounded-xl border border-slate-200 bg-white p-7 sm:p-8">
+                            <h3 className="text-2xl font-bold text-slate-900">Comprar o sistema</h3>
+                            <p className="mt-3 leading-relaxed text-slate-600">Um sistema desenvolvido de acordo com as necessidades da sua empresa, com código e funcionalidades seus após a entrega.</p>
+                            <ul className="mt-6 flex-1 space-y-3 text-sm leading-relaxed text-slate-700">
+                                <li>• O escopo e o investimento da compra são definidos em uma proposta, conforme as funcionalidades e a complexidade do projeto.</li>
+                                <li>• Após a entrega, o código e as funcionalidades do sistema pertencem a você.</li>
+                                <li>• Os dois primeiros meses de hospedagem e manutenção estão incluídos sem custo adicional.</li>
+                                <li>• Após esse período, você pode continuar com a hospedagem e manutenção da Chonnostech por R$ 100 por mês ou migrar o sistema para outro provedor.</li>
+                                <li>• Na continuidade com a Chonnostech, a mensalidade inclui manutenção de rotina, ajustes na interface e implementação de novas funcionalidades e regras de negócio.</li>
+                            </ul>
+                        </div>
+                    </Reveal>
+                    <Reveal delay={90} className="h-full">
+                        <div className="flex h-full flex-col rounded-xl border border-blue-200 bg-white p-7 sm:p-8">
+                            <h3 className="text-2xl font-bold text-slate-900">Alugar o sistema</h3>
+                            <p className="mt-3 leading-relaxed text-slate-600">Um sistema desenvolvido para as necessidades da sua empresa, disponível por uma mensalidade definida conforme o projeto.</p>
+                            <ul className="mt-6 flex-1 space-y-3 text-sm leading-relaxed text-slate-700">
+                                <li>• Você apresenta o que precisa, e a mensalidade é definida na proposta conforme as funcionalidades e a complexidade do sistema.</li>
+                                <li>• O aluguel começa em R$ 100 por mês. O valor pode variar de acordo com o projeto solicitado.</li>
+                                <li>• Para iniciar o desenvolvimento, é necessário pagar uma entrada equivalente a 50% do valor mensal do aluguel.</li>
+                                <li>• A mensalidade inclui hospedagem na Chonnostech, cuidados de segurança e manutenção, conforme as condições da proposta.</li>
+                                <li>• Na modalidade de aluguel, o sistema permanece de propriedade da Chonnostech.</li>
+                                <li>• A mensalidade pode ser paga por Pix ou boleto, nas condições informadas na proposta.</li>
+                            </ul>
+                            <p className="mt-5 rounded-lg bg-blue-50 p-4 text-sm text-slate-700">Por exemplo: para um aluguel de R$ 100 por mês, a entrada é de R$ 50.</p>
+                        </div>
+                    </Reveal>
+                </div>
+                <div className="mt-8 flex flex-wrap justify-center gap-5 text-center">
+                    <Link href="/como-funciona" className="font-semibold text-[#1D4FE0] hover:underline">Ver todas as condições →</Link>
+                    <Link href="/contato" className="font-semibold text-[#1D4FE0] hover:underline">Solicitar uma proposta →</Link>
                 </div>
             </section>
 

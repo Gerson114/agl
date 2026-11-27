@@ -2,9 +2,9 @@ import { createPageMetadata } from "../lib/metadata";
 import Solucoes from "../components/solucoes/solucoes";
 
 export const metadata = createPageMetadata({
-    title: "Soluções em Sistemas e Automação | Chonnostech",
+    title: "Soluções em Sistemas e Tráfego Pago | Chonnostech",
     description:
-        "Conheça as soluções da Chonnostech: sistemas internos, gestão de tarefas, dashboards e automação. Defina o projeto ideal para a operação da sua empresa.",
+        "Conheça as soluções da Chonnostech: sistemas sob medida, automação e tráfego pago para sua empresa.",
     path: "/solucoes",
 });
 

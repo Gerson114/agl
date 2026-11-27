@@ -1,7 +1,7 @@
 import Link from "next/link";
 import {
     FaLaptopCode,
-    FaGears,
+    FaBullhorn,
     FaArrowRight,
     FaHandshake,
     FaShieldHalved,
@@ -26,22 +26,22 @@ interface Destaque {
 
 const destaques: Destaque[] = [
     { icone: FaShieldHalved, texto: "Sistemas internos sob medida" },
-    { icone: FaHandshake, texto: "Automação dos seus processos" },
-    { icone: FaHeadset, texto: "Atendimento direto com quem desenvolve" },
+    { icone: FaHandshake, texto: "Meta Ads e landing pages" },
+    { icone: FaHeadset, texto: "Atendimento próximo e personalizado" },
 ];
 
 const paginas = [
     {
         icone: FaLaptopCode,
         titulo: "Sistemas internos",
-        descricao: "Reúna tarefas, equipes e dados da operação em um sistema feito para a rotina da sua empresa.",
+        descricao: "Organize agendamentos, pedidos, tarefas, projetos e equipes em um sistema feito para sua rotina.",
         href: "/sistema",
     },
     {
-        icone: FaGears,
-        titulo: "Automação de processos",
-        descricao: "Conecte ferramentas e automatize etapas repetitivas conforme as regras do seu negócio.",
-        href: "/automacoes",
+        icone: FaBullhorn,
+        titulo: "Meta Ads e landing pages",
+        descricao: "Divulgue sua empresa no Instagram e Facebook e apresente sua oferta em uma landing page.",
+        href: "/trafego-pago",
     },
     {
         icone: FaShieldHalved,
@@ -84,7 +84,7 @@ export default function Home() {
                         className="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-900 tracking-tight leading-tight"
                         style={{ fontFamily: FONT_DISPLAY }}
                     >
-                        Sistemas internos e automações para sua empresa
+                        Tecnologia e anúncios para impulsionar seu negócio
                     </h2>
                 </Reveal>
 
@@ -92,12 +92,12 @@ export default function Home() {
                     {paginas.map((p, index) => {
                         const Icone = p.icone;
                         return (
-                            <Reveal key={p.href} delay={index * 90} className="h-full">
+                            <Reveal key={p.titulo} delay={index * 90} className="h-full">
                                 <Link
                                     href={p.href}
                                     className="group h-full flex flex-col gap-5 rounded-xl border border-slate-200 bg-white p-7 transition-colors duration-200 hover:border-blue-300 sm:p-8"
                                 >
-                                    <div className="flex items-center justify-center w-12 h-12 rounded-lg rounded-lg bg-[#1D4FE0]/10">
+                                    <div className="flex items-center justify-center w-12 h-12 rounded-lg bg-[#1D4FE0]/10">
                                         <Icone className="text-lg text-[#1D4FE0]" />
                                     </div>
                                     <h3
@@ -132,20 +132,20 @@ export default function Home() {
                         className="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-900 tracking-tight leading-tight"
                         style={{ fontFamily: FONT_DISPLAY }}
                     >
-                        Sua equipe pronta para trabalhar com mais clareza?
+                        Pronto para dar o próximo passo no seu negócio?
                     </h2>
                     <p
                         className="mt-4 text-slate-600 text-base sm:text-lg leading-relaxed"
                         style={{ fontFamily: FONT_BODY }}
                     >
-                        Conte como sua empresa trabalha. Vamos encontrar o sistema ou a automação que faz sentido para sua operação.
+                        Conte seus objetivos para encontrarmos a solução em sistemas ou tráfego pago que faz sentido para sua empresa.
                     </p>
                     <Link
                         href="/contato"
                         className="mt-8 inline-flex items-center justify-center gap-2 bg-[#1D4FE0] hover:bg-[#1640C2] text-white font-semibold text-sm sm:text-base px-9 py-3.5 shadow-lg hover:shadow-xl transition-all duration-200"
                         style={{ fontFamily: FONT_BODY }}
                     >
-                        Conversar sobre meu processo
+                        Conversar sobre meu projeto
                     </Link>
                 </Reveal>
             </section>

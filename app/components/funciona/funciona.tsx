@@ -18,42 +18,60 @@ const FONT_MONO = "'JetBrains Mono', monospace";
 
 const gruposEtapas = [
     {
-        titulo: "Sistemas Personalizados",
+        titulo: "Compra do sistema",
         itens: [
             {
                 icone: FaFileSignature,
-                titulo: "O sistema é seu, desde o primeiro dia",
-                resumo: "Sem letrinha miúda: propriedade é sua.",
-                conteudo:
-                    "Assim que o sistema fica pronto e é entregue, ele é 100% seu — código e funcionalidades. Você não fica refém da agência para continuar usando.",
+                titulo: "O sistema é seu após a entrega",
+                resumo: "Na compra, você recebe a propriedade do sistema.",
+                conteudo: "Após a conclusão e entrega do sistema comprado, o código e as funcionalidades são seus.",
             },
             {
                 icone: FaGift,
-                titulo: "2 primeiros meses: hospedagem e manutenção grátis",
-                resumo: "Você testa o sistema rodando de verdade, sem custo.",
-                conteudo:
-                    "Assim que o sistema é entregue, você tem 2 meses de hospedagem e manutenção inclusas, sem custo, para validar que tudo está funcionando do jeito certo.",
+                titulo: "2 primeiros meses de hospedagem e manutenção grátis",
+                resumo: "Hospedagem e manutenção inclusas por dois meses após a entrega.",
+                conteudo: "Após a entrega do sistema comprado, você conta com dois meses de hospedagem e manutenção sem custo adicional.",
             },
             {
                 icone: FaCreditCard,
-                titulo: "Depois dos 2 meses: R$ 100/mês, se você quiser continuar com a gente",
-                resumo: "Só paga quem decide ficar hospedado conosco.",
-                conteudo:
-                    "Passado esse período, se você quiser manter a hospedagem com a gente, o investimento passa a ser de R$ 100,00 por mês. Se preferir migrar para outro provedor, pode levar o sistema — ele é seu.",
+                titulo: "Após os 2 meses: R$ 100 por mês, se desejar continuar",
+                resumo: "A continuidade da hospedagem com a Chonnostech é opcional.",
+                conteudo: "Depois dos dois meses, você pode manter a hospedagem com a Chonnostech por R$ 100 por mês ou migrar o sistema para outro provedor.",
             },
             {
                 icone: FaGlobe,
-                titulo: "O que está incluso nesse valor mensal",
-                resumo: "Manutenção, ajustes e novas funcionalidades inclusas.",
-                conteudo:
-                    "Ficando com a gente, a mensalidade de R$ 100,00 já cobre manutenção de rotina, ajustes na interface do sistema e implementação de lógica nova (novas funcionalidades e regras de negócio do sistema), sem cobranças extras por fora.",
+                titulo: "O que está incluído na mensalidade após a compra",
+                resumo: "Hospedagem, manutenção, ajustes e novas funcionalidades.",
+                conteudo: "A mensalidade de R$ 100 inclui hospedagem, manutenção de rotina, ajustes na interface e implementação de novas funcionalidades e regras de negócio.",
             },
+        ],
+    },
+    {
+        titulo: "Aluguel do sistema",
+        itens: [
             {
                 icone: FaKey,
-                titulo: "Não quer comprar? Você pode alugar o sistema",
-                resumo: "Mesmo valor de R$ 100/mês, só que sem comprar.",
-                conteudo:
-                    "Se preferir não comprar, dá para alugar o sistema pelo mesmo valor de R$ 100,00 por mês. Nesse plano a manutenção continua inclusa e você pode pedir ajustes na interface do sistema, mas não tem direito a alterações de lógica (regras internas do sistema) — só quem compra o sistema tem esse direito.",
+                titulo: "Sistema sob medida por mensalidade",
+                resumo: "A mensalidade começa em R$ 100 e varia conforme o sistema solicitado.",
+                conteudo: "Você conta o que precisa e definimos o valor mensal de acordo com as funcionalidades e a complexidade do sistema. O aluguel começa em R$ 100 por mês. Nessa modalidade, a propriedade do sistema permanece com a Chonnostech.",
+            },
+            {
+                icone: FaFileSignature,
+                titulo: "Entrada de 50% do valor do aluguel",
+                resumo: "O desenvolvimento começa após o pagamento da entrada.",
+                conteudo: "Para começar a desenvolver o sistema alugado, você paga uma entrada equivalente a 50% do valor mensal do aluguel definido na proposta. Por exemplo: se o aluguel for R$ 100 por mês, a entrada será de R$ 50.",
+            },
+            {
+                icone: FaGlobe,
+                titulo: "O que está incluído no aluguel",
+                resumo: "Hospedagem da Chonnostech, segurança e manutenção.",
+                conteudo: "O aluguel inclui hospedagem na Chonnostech, cuidados de segurança e manutenção do sistema. Os serviços e limites aplicáveis serão detalhados na proposta.",
+            },
+            {
+                icone: FaCreditCard,
+                titulo: "Pagamento por Pix ou boleto",
+                resumo: "Escolha a forma de pagamento da mensalidade.",
+                conteudo: "A mensalidade pode ser paga por Pix ou boleto. As datas e demais condições de pagamento serão informadas na proposta.",
             },
         ],
     },
@@ -180,8 +198,7 @@ export default function Funciona({ headingLevel = "h2" }: { headingLevel?: "h1" 
                     className="mt-6 text-slate-600 text-lg leading-relaxed"
                     style={{ fontFamily: FONT_BODY }}
                 >
-                    Transparência do início ao fim: o sistema é seu, o período grátis
-                    tem prazo definido e o que vem depois cabe no bolso.
+                    Você pode comprar seu sistema e ter a propriedade dele ou alugar uma solução desenvolvida para sua empresa, pagando uma mensalidade. Confira como funciona cada opção.
                 </p>
             </Reveal>
 

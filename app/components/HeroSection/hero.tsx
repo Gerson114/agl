@@ -27,7 +27,7 @@ export default function Hero() {
                             style={{ fontFamily: FONT_BODY, animationDelay: "0ms" }}
                         >
                             <span className="w-6 h-px bg-[#BFD7FF]" />
-                            Sistemas internos · Automação de processos
+                            Criação de sistemas · Tráfego pago
                         </span>
 
                         <h1
@@ -35,9 +35,9 @@ export default function Hero() {
                             className="hero-in font-bold text-3xl leading-[1.1] sm:text-4xl md:text-5xl lg:text-6xl tracking-tight"
                             style={{ fontFamily: FONT_DISPLAY, animationDelay: "90ms" }}
                         >
-                            Sistemas internos.
+                            Sistemas para organizar.
                             <br />
-                            <span className="text-[#F2853D]">Automação de processos.</span>
+                            <span className="text-[#F2853D]">Anúncios para crescer.</span>
                         </h1>
 
                         <div
@@ -49,7 +49,7 @@ export default function Hero() {
                             className="hero-in mt-5 text-base sm:text-lg text-slate-300 max-w-136 leading-relaxed"
                             style={{ fontFamily: FONT_BODY, animationDelay: "240ms" }}
                         >
-                            Organize tarefas e automatize processos em um só lugar.
+                            Criamos sistemas para agendamentos, pedidos, tarefas e projetos, além de campanhas no Meta Ads e landing pages para alcançar novos clientes.
                         </p>
 
                         <div
@@ -67,11 +67,11 @@ export default function Hero() {
 
                             <Link
                                 id="btn-saiba-mais"
-                                href="/automacoes"
+                                href="/solucoes"
                                 className="inline-flex items-center justify-center py-3.5 px-9 border border-white/40 bg-white/5 backdrop-blur-sm text-sm sm:text-base font-semibold text-white hover:bg-white/15 hover:border-white/70 transition-all duration-200 ease-in-out cursor-pointer focus:outline-none focus:ring-2 focus:ring-white/40"
                                 style={{ fontFamily: FONT_BODY }}
                             >
-                                Ver automações
+                                Conhecer soluções
                             </Link>
                         </div>
                     </div>

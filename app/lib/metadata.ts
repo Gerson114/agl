@@ -22,7 +22,7 @@ export function createPageMetadata({ title, description, path }: PageMetadata): 
                 url: "/og-image.jpg",
                 width: 1200,
                 height: 630,
-                alt: "Chonnostech — Sistemas Internos e Automação de Processos",
+                alt: "Chonnostech — Sistemas sob medida e tráfego pago",
             }],
         },
         twitter: {
@@ -35,8 +35,8 @@ export function createPageMetadata({ title, description, path }: PageMetadata): 
 }
 
 export const homeMetadata = createPageMetadata({
-    title: "Sistemas Internos e Automação | Chonnostech",
+    title: "Criação de Sistemas e Tráfego Pago | Chonnostech",
     description:
-        "Organize tarefas, equipes e informações com sistemas internos e automação de processos. A Chonnostech desenvolve soluções sob medida para sua empresa.",
+        "Sistemas para agendamentos, pedidos, tarefas, projetos, equipes e dashboards, além de Meta Ads e criação de landing pages.",
     path: "/",
 });

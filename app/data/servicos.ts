@@ -1,4 +1,4 @@
-import { FaLaptopCode, FaListCheck, FaChartLine, FaGears } from "react-icons/fa6";
+import { FaLaptopCode, FaListCheck, FaChartLine, FaGears, FaBullhorn, FaDesktop } from "react-icons/fa6";
 import type { IconType } from "react-icons";
 
 export const NUMERO_WHATSAPP = "5581983583549";
@@ -20,14 +20,38 @@ export interface Servico {
 
 export const servicos: Servico[] = [
     {
+        icone: FaBullhorn,
+        titulo: "Tráfego pago com Meta Ads",
+        descricao: "Planejamento e gestão de anúncios no Instagram e Facebook para alcançar pessoas interessadas no seu negócio.",
+        preco: "", prefixoPreco: "proposta sob consulta", sobConsulta: true,
+        url: "campanhas", destaque: false, badge: "Anúncios online",
+        condicoes: {
+            pagamento: "A proposta considera os objetivos, os canais e o investimento em mídia definidos para o negócio.",
+            bonus: ["Estratégia de campanhas e públicos", "Anúncios no Instagram e Facebook", "Mensuração e acompanhamento de indicadores", "Otimização das campanhas"],
+        },
+        linkSlug: "/contato",
+    },
+    {
+        icone: FaDesktop,
+        titulo: "Criação de landing page",
+        descricao: "Uma página para apresentar sua oferta e facilitar o contato ou a solicitação de orçamento.",
+        preco: "", prefixoPreco: "projeto sob medida", sobConsulta: true,
+        url: "landing-page", destaque: false, badge: "Página de campanha",
+        condicoes: {
+            pagamento: "A proposta considera os objetivos, o conteúdo e as funcionalidades necessárias para a página.",
+            bonus: ["Página adaptada para celular", "Apresentação da oferta", "Chamada para contato ou orçamento", "Mensuração conforme o projeto"],
+        },
+        linkSlug: "/contato",
+    },
+    {
         icone: FaLaptopCode,
         titulo: "Sistema interno sob medida",
-        descricao: "Um sistema para organizar informações, rotinas e decisões, desenvolvido conforme a operação da sua empresa.",
+        descricao: "Um sistema para organizar agendamentos, pedidos, tarefas, projetos e equipes, conforme a rotina da sua empresa.",
         preco: "100", prefixoPreco: "a partir de R$", sufixoPreco: "/mês",
         url: "seusistema.com.br/painel", destaque: true, badge: "Sob medida",
         condicoes: {
-            pagamento: "Aluguel a partir de R$ 100/mês. Para a compra do sistema, o escopo e o investimento são definidos após entendermos o seu negócio.",
-            bonus: ["Levantamento do processo atual", "Módulos de tarefas, equipe e operação", "Dashboard com indicadores do negócio", "Suporte técnico conforme o plano"],
+            pagamento: "Você pode comprar ou alugar. O aluguel começa em R$ 100/mês e varia conforme o sistema solicitado. Para iniciar o desenvolvimento, a entrada é de 50% do valor mensal do aluguel. Pagamento por Pix ou boleto.",
+            bonus: ["Levantamento do processo atual", "Agendamentos, pedidos, tarefas e projetos", "Gestão de equipes", "Dashboard com indicadores do negócio", "Suporte técnico conforme o plano"],
         },
         linkSlug: "/contato",
     },
