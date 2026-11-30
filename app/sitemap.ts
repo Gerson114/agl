@@ -10,7 +10,6 @@ const rotas: { path: string; priority: number; changeFrequency: MetadataRoute.Si
   { path: '/', priority: 1.0, changeFrequency: 'weekly' },
   { path: '/sistema', priority: 0.9, changeFrequency: 'monthly' },
   { path: '/trafego-pago', priority: 0.9, changeFrequency: 'monthly' },
-  { path: '/automacoes', priority: 0.9, changeFrequency: 'monthly' },
   { path: '/solucoes', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/como-funciona', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/sobre', priority: 0.6, changeFrequency: 'yearly' },
