@@ -1,4 +1,4 @@
-import { MetadataRoute } from 'next'
+import type { MetadataRoute } from 'next'
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -6,10 +6,10 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/admin/', '/.next/', '/private/'],
+        // Não bloquear /_next/: o Google precisa dos JS/CSS para renderizar as páginas.
+        disallow: ['/api/'],
       },
     ],
     sitemap: 'https://chonnostech.com/sitemap.xml',
-    host: 'https://chonnostech.com',
   }
 }

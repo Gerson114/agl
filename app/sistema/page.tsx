@@ -17,7 +17,7 @@ const FONT_DISPLAY = "'Plus Jakarta Sans', sans-serif";
 const FONT_BODY = "'Inter', sans-serif";
 
 export const metadata = createPageMetadata({
-    title: "Sistemas Internos sob Medida | Chonnostech",
+    title: "Criação de Sistemas sob Medida | Chonnostech",
     description:
         "Sistemas sob medida para agendamentos, pedidos, tarefas, projetos, equipes e dashboards, de acordo com a rotina da sua empresa.",
     path: "/sistema",
@@ -72,7 +72,7 @@ export default function SistemaPage() {
                         className="text-3xl sm:text-4xl md:text-5xl font-bold text-black tracking-tight leading-tight"
                         style={{ fontFamily: FONT_DISPLAY }}
                     >
-                        Um sistema para sua empresa, do jeito que você precisa
+                        Sistemas sob medida para organizar sua empresa
                     </h1>
                     <div className="mt-5 mx-auto w-16 h-1.5 bg-[#1D4FE0]" />
                     <p

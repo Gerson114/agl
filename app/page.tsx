@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import {
     FaLaptopCode,
     FaBullhorn,
@@ -124,6 +125,22 @@ export default function Home() {
                         );
                     })}
                 </div>
+            </section>
+
+            <section className="w-full bg-white px-4 py-20" aria-labelledby="clientes-titulo">
+                <Reveal className="mx-auto max-w-5xl text-center">
+                    <Eyebrow>Clientes</Eyebrow>
+                    <h2 id="clientes-titulo" className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl" style={{ fontFamily: FONT_DISPLAY }}>
+                        Empresas que confiam na Chonnostech
+                    </h2>
+                    <div className="mx-auto mt-10 flex max-w-sm items-center gap-5 rounded-xl border border-slate-200 bg-white p-5 text-left">
+                        <Image src="/speedjato.jpeg" alt="Logo Speedjato Estética Automotiva" width={96} height={96} className="h-24 w-24 shrink-0 rounded-lg object-contain bg-black" />
+                        <div>
+                            <h3 className="font-bold text-slate-900" style={{ fontFamily: FONT_DISPLAY }}>Speedjato</h3>
+                            <p className="mt-1 text-sm text-slate-600" style={{ fontFamily: FONT_BODY }}>Estética automotiva</p>
+                        </div>
+                    </div>
+                </Reveal>
             </section>
 
             <section className="w-full py-20 px-4 bg-[#F5F6FA] text-center">

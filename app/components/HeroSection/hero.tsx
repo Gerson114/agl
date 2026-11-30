@@ -35,9 +35,9 @@ export default function Hero() {
                             className="hero-in font-bold text-3xl leading-[1.1] sm:text-4xl md:text-5xl lg:text-6xl tracking-tight"
                             style={{ fontFamily: FONT_DISPLAY, animationDelay: "90ms" }}
                         >
-                            Sistemas para organizar.
+                            Sistemas sob medida.
                             <br />
-                            <span className="text-[#F2853D]">Anúncios para crescer.</span>
+                            <span className="text-[#F2853D]">Meta Ads para crescer.</span>
                         </h1>
 
                         <div

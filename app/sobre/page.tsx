@@ -22,7 +22,7 @@ const FONT_MONO = "'JetBrains Mono', monospace";
 export const metadata = createPageMetadata({
     title: "Sobre Nós | Chonnostech",
     description:
-        "Conheça a Chonnostech e nossa forma de desenvolver sistemas e automações: atendimento direto, tecnologia sob medida, transparência e suporte após a entrega.",
+        "Conheça a Chonnostech: criação de sistemas sob medida, gestão de tráfego pago no Meta Ads e landing pages para empresas.",
     path: "/sobre",
 });
 

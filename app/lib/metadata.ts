@@ -35,8 +35,8 @@ export function createPageMetadata({ title, description, path }: PageMetadata): 
 }
 
 export const homeMetadata = createPageMetadata({
-    title: "Criação de Sistemas e Tráfego Pago | Chonnostech",
+    title: "Sistemas sob Medida e Meta Ads | Chonnostech",
     description:
-        "Sistemas para agendamentos, pedidos, tarefas, projetos, equipes e dashboards, além de Meta Ads e criação de landing pages.",
+        "Criamos sistemas para agendamentos, pedidos e gestão de equipes. Também oferecemos Meta Ads e landing pages para empresas.",
     path: "/",
 });

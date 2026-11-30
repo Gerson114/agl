@@ -97,7 +97,7 @@ export default function RootLayout({
               url: baseUrl,
               image: `${baseUrl}/logo.png`,
               description:
-                "Criação de sistemas sob medida e gestão de tráfego pago para empresas.",
+                "Desenvolvimento de sistemas para agendamentos, pedidos, tarefas e equipes, gestão de Meta Ads e criação de landing pages para empresas.",
               address: {
                 "@type": "PostalAddress",
                 addressCountry: "BR",
@@ -123,7 +123,8 @@ export default function RootLayout({
                 name: "Sistemas sob medida e tráfego pago",
                 itemListElement: [
                   { "@type": "Service", name: "Sistema interno sob medida", description: "Sistemas internos personalizados para organizar as rotinas e informações da empresa." },
-                  { "@type": "Service", name: "Tráfego pago", description: "Planejamento e gestão de campanhas de anúncios online." },
+                  { "@type": "Service", name: "Tráfego pago com Meta Ads", description: "Planejamento e gestão de campanhas no Instagram e Facebook." },
+                  { "@type": "Service", name: "Criação de landing pages", description: "Desenvolvimento de páginas para apresentar ofertas e receber contatos." },
                   { "@type": "Service", name: "Automação de processos", description: "Mapeamento e automação de processos empresariais e integração entre ferramentas." },
                   { "@type": "Service", name: "Gestão de tarefas e equipes", description: "Sistemas de tarefas, projetos, prazos e equipes feitos sob medida." },
                   { "@type": "Service", name: "Dashboards e indicadores", description: "Painéis de gestão com indicadores da operação e do negócio." },
